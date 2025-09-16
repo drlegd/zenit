@@ -1,0 +1,19 @@
+{
+	"short_name": "AZ",
+	"name": "Academia Zenit",
+	"lang": "es",
+	"description": "Formate con cursos cortos, prácticos y actualizados en Academia Zenit. Aprende nuevas habilidades en semanas y mejora tus oportunidades laborales.",
+	"icons": [
+		{
+			"src": "img/logo.png",
+			"type": "image/png",
+			"sizes": "400x400"
+		}
+		
+	],
+	"start_url": "index.html",
+	"display": "standalone",
+	"background_color": "#000000",
+	"theme_color": "#9534f0",
+	"orientation": "natural"
+}
